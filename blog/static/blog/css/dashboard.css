@@ -1,0 +1,71 @@
+/* General page styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Dashboard container */
+.dashboard-container {
+  max-width: 800px;
+  margin: 60px auto;
+  margin-top: 20rem;
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Account section */
+h3 {
+  margin-top: 25px;
+  color: #1e88e5;
+  border-bottom: 2px solid #1e88e5;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Logout link */
+a {
+  color: #e74c3c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Greeting section */
+.greeting {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}

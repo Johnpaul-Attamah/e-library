@@ -1,0 +1,27 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block title %}Dashboard | The African Library{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blog/css/content.css' %}" />
+<link rel="stylesheet" href="{% static 'blog/css/dashboard.css' %}" />
+
+{% endblock %} 
+
+{% block content %}
+<div class="dashboard-container">
+  <h2>Hello, {{ user.username }} 👋</h2>
+  <p class="greeting">{{ greeting }}</p>
+
+  <h3>Your Account Details</h3>
+  <ul>
+    <li>Email: {{ user.email }}</li>
+    <li>Date Joined: {{ user.date_joined|date:"F j, Y" }}</li>
+    <li>Last Login: {{ user.last_login|date:"F j, Y, g:i a" }}</li>
+  </ul>
+
+  <form action="{% url 'logout' %}" method="post">
+  {% csrf_token %}
+  <button type="submit">Logout</button>
+</form>
+</div>
+{% endblock %} 

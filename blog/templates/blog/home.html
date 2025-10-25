@@ -1,0 +1,144 @@
+{% extends 'blog/base.html' %} 
+{% load static %} 
+{% block title %}Home | The African Library{% endblock %} 
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blog/css/home.css' %}" />
+{% endblock %} 
+{% block content %}
+<header class="hero-section">
+  <div class="hero-content">
+    <h1>Collection of African Library Online Services </h1>
+    <div class="hero-actions">
+      <a href="#" class="hero-btn btn-primary">library materials</a>
+      <a href="#" class="hero-btn btn-secondary">online resources</a>
+    </div>
+  </div>
+</header>
+<section class="research">
+  <h2>Search foor Materials (Books, DVDs, CDs, etc.)</h2>
+  <form id="search-form">
+    <input type="text" name="search-item">
+    <button type="submit">Search</button>
+  </form>
+</section>
+<section class="features">
+  <div class="feature">
+    <span class="icon icon-primary"><i class="fa-solid fa-tv"></i></span>
+    <div class="feature-description">
+      <h3>online resources</h3>
+      <p>
+        Find information from magazines, newspapers, and other
+        resources about health, business, law, education, history,
+        biography, genealogy, literature, and science on our 
+        online resources page
+      </p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span class="icon icon-secondary"><i class="fa-brands fa-youtube"></i></span>
+    <div class="feature-description">
+      <h3>video</h3>
+      <p>
+        View a series of brief videos by category to learn about
+        some of the most popular services available for free 
+        from your local library on our video page
+      </p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span class="icon icon-tertiary"><i class="fa-solid fa-question"></i></span>
+    <div class="feature-description">
+      <h3>Ask a Librarian</h3>
+      <p>
+        AskUsNow! is the state-wide interactive information
+        service 24 hours a day, 7 days a week that uses the expertise
+        of librarians to provide answers to questions, research
+        guidance, and help navigating the internet.
+      </p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span class="icon icon-primary"><i class="fa-solid fa-arrow-pointer"></i></span>
+    <div class="feature-description">
+      <h3>Downloadable Materials</h3>
+      <p>
+        Search for and download ebooks and audio books 
+        from our eLibrary.
+      </p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span class="icon icon-secondary"><i class="fa-solid fa-book"></i></span>
+    <div class="feature-description">
+      <h3>Get Books from Other Libraries</h3>
+      <p>
+        Search for and get books from other libraries using
+        our software tools.
+      </p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span class="icon icon-tertiary"><i class="fa-solid fa-pen-to-square"></i></span>
+    <div class="feature-description">
+      <h3>Library ELF</h3>
+      <p>
+        Library ELF helps you manage accounts or customize your
+        hold and overdue notifications. visit our page for more 
+        information!
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <h2>what's hot</h2>
+  <section class="services-contents">
+    <figure class="service">
+      <div class="img-box">
+        <img src="{% static 'blog/images/features1.jpg' %}" alt="">
+      </div>
+      <figcaption>
+        <h3>Amet consectetur adipisicing elit. Alias, qui.</h3>
+        <span>March 1, 2016 | 2 comments</span>
+        <p>
+          Consectetur adipisicing elit. Vitae voluptates facere 
+          necessitatibus nostrum repellat quidem voluptas maxime 
+          aut suscipit! Dolores, quis doloremque [...]</p>
+      </figcaption>
+    </figure>
+
+    <figure class="service">
+      <div class="img-box">
+        <img src="{% static 'blog/images/features2.jpg' %}" alt="">
+      </div>
+      <figcaption>
+        <h3>Amet consectetur adipisicing elit. Alias, qui.</h3>
+        <span>March 1, 2016 | 2 comments</span>
+        <p>
+          Consectetur adipisicing elit. Vitae voluptates facere 
+          necessitatibus nostrum repellat quidem voluptas maxime 
+          aut suscipit! Dolores, quis doloremque [...]</p>
+      </figcaption>
+    </figure>
+
+    <figure class="service">
+      <div class="img-box">
+        <img src="{% static 'blog/images/features3.jpg' %}" alt="">
+      </div>
+      <figcaption>
+        <h3>Amet consectetur adipisicing elit. Alias, qui.</h3>
+        <span>March 1, 2016 | 2 comments</span>
+        <p>
+          Consectetur adipisicing elit. Vitae voluptates facere 
+          necessitatibus nostrum repellat quidem voluptas maxime 
+          aut suscipit! Dolores, quis doloremque [...]</p>
+      </figcaption>
+    </figure>
+  </section>
+</section>
+{% endblock %}

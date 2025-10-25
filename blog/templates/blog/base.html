@@ -1,0 +1,134 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="{% static 'blog/css/base.css' %}">
+
+    {% block extra_css %}{% endblock %}
+
+    <title>{% block title%}The African Library{% endblock %}</title>
+  </head>
+  <body>
+    <header class="lib-header">
+      <nav class="contact-nav">
+        <section class="contact-nav__social">
+          <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        </section>
+        <section class="contact-nav__activities">
+          <a class="activity" href="#">
+            <span class="icon"><i class="fa-solid fa-user"></i></span>
+            <span class="detail">my account</span>
+          </a>
+          {% block currentPage %}
+          <a class="activity" href="/">
+            <span class="icon"><i class="fa-solid fa-house"></i></span>
+            <span class="detail">home</span>
+          </a>
+          {% endblock %}
+        </section>
+      </nav>
+      <nav class="feature-nav">
+        <a class="main-logo" href="/">
+          <span class="logo-img">
+            <img src="{% static 'blog/images/logo.svg' %}" alt="library logo" />
+          </span>
+          <span class="logo-text">eLibrary</span>
+        </a>
+        <section class="menu">
+          <a href="#" class="menu-link">find library materials</a>
+          <a href="#" class="menu-link">Online Resources</a>
+          <a href="#" class="menu-link">About us</a>
+          <a href="#" class="menu-link">contact us</a>
+          <span class="menu-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+        </section>
+      </nav>
+    </header>
+    <main id="wrapper">{% block content %} {% endblock %}</main>
+    <footer class="main-footer">
+      <section class="footer-grids">
+        <div class="grid-block">
+          <div class="footer-logo">
+            <span class="logo-img">
+              <img
+                src="{% static 'blog/images/logo.svg' %}"
+                alt="library logo"
+              />
+            </span>
+            <span class="logo-text">eLibrary</span>
+          </div>
+          <div class="grid-list">
+            <a href="#" class="grid-list-item">
+              <span class="icon"><i class="fa-solid fa-user"></i></span>
+              <span class="detail">my account</span>
+            </a>
+            <a href="#" class="grid-list-item">
+              <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+              <span class="detail">contact us</span>
+            </a>
+            <a href="#" class="grid-list-item">
+              <span class="icon">
+                 <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="detail">search for materials</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid-block">
+          <h2>Recent tweets</h2>
+          <div class="tweets">
+            <div class="tweet">
+              <span class="icon"><i class="fa-brands fa-x-twitter"></i></span>
+              <span class="tweet-text"
+                >Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, quas. <br />
+                1 hour ago</span
+              >
+            </div>
+            <div class="tweet">
+              <span class="icon"><i class="fa-brands fa-x-twitter"></i></span>
+              <span class="tweet-text"
+                >Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, quas. <br />
+                2 hours ago</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="grid-block">
+          <h2>what's hot</h2>
+          <div class="hot-body">
+            <p>sit amet consectetur adipisicing elit.</p>
+            <p>consectetur, adipisicing elit. Provident, cum.</p>
+            <p>adipisicing elit. Totam ipsum aliquid sint doloribus!</p>
+          </div>
+        </div>
+      </section>
+      <section class="footer-copyrights">
+        <p>
+          Copyright &copy;2025 African Regional Library Association, Inc. All
+          Rights Reserved.
+        </p>
+        <section class="footer-social">
+          <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        </section>
+      </section>
+    </footer>
+  </body>
+</html>
